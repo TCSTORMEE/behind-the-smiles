@@ -1,0 +1,104 @@
+
+body {
+margin: 0;
+font-family: Arial, sans-serif;
+background-color: #fff5fa;
+color: #493b50;
+}
+
+header {
+background-color: #d9c2e9;
+text-align: center;
+padding: 25px;
+}
+
+header h1 {
+font-size: 40px;
+margin-bottom: 5px;
+}
+
+nav {
+margin-top: 20px;
+}
+
+nav a {
+text-decoration: none;
+color: #493b50;
+margin: 10px;
+font-weight: bold;
+}
+
+section {
+padding: 40px;
+text-align: center;
+}
+
+.welcome {
+background-color: #f3e5f5;
+padding: 70px 30px;
+}
+
+.welcome p {
+max-width: 600px;
+margin: 20px auto;
+line-height: 1.7;
+}
+
+.button {
+display: inline-block;
+background-color: #b58acb;
+color: white;
+padding: 12px 20px;
+text-decoration: none;
+border-radius: 20px;
+margin-top: 15px;
+}
+
+.cards {
+display: flex;
+justify-content: center;
+flex-wrap: wrap;
+gap: 20px;
+}
+
+.card {
+background-color: white;
+padding: 20px;
+width: 200px;
+border-radius: 15px;
+box-shadow: 0 3px 8px #ddd;
+}
+
+.quiz-box {
+background-color: white;
+padding: 25px;
+max-width: 500px;
+margin: auto;
+border-radius: 15px;
+}
+
+button {
+background-color: #b58acb;
+color: white;
+border: none;
+padding: 12px 25px;
+border-radius: 20px;
+cursor: pointer;
+margin: 8px;
+}
+
+button:hover {
+background-color: #9167a8;
+}
+
+#feedback {
+font-weight: bold;
+margin-top: 20px;
+}
+
+footer {
+background-color: #d9c2e9;
+text-align: center;
+padding: 20px;
+}
+
